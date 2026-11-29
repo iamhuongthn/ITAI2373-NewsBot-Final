@@ -9,6 +9,8 @@ NewsBot 2.0 extends the original midterm's BBC news classification, VADER sentim
 
 ## Google Colab (recommended)
 
+Run `notebooks/NewsBot2_Quickstart.ipynb` followed by `notebooks/NewsBot2_Advanced_Evaluation.ipynb` in a fresh runtime. Both saved notebooks contain executed evidence. Setup downloads the BBC corpus and public models.
+
 ## Local setup (Python 3.10-3.12)
 
 ```bash
@@ -46,13 +48,41 @@ Open http://127.0.0.1:5000. Run commands from the repository root. On some envir
 
 ## Evaluation and limitations
 
-`python scripts/evaluate.py` writes actual held-out classification metrics to `evaluation/final_classifier_evaluation.json`. Topic quality, semantic search relevance, summary factuality, translation quality, conversation accuracy and production deployment need additional evaluation. Model probabilities are not calibrated confidence guarantees. Co-occurring entities are not verified relationships. This project is an academic demonstration, not a production-hardened service.
+`python scripts/evaluate.py` writes actual held-out classification metrics to `evaluation/final_classifier_evaluation.json`. Recorded topic, retrieval, summary and conversation evaluations are summarized below. Independent translation quality and production deployment remain unverified. Model probabilities are not calibrated confidence guarantees. Co-occurring entities are not verified relationships. This project is an academic demonstration, not a production-hardened service.
 
 
-## Recorded evaluation and next run
+## Recorded final execution
 
-The supplied pre-fix run measured NMF NPMI 0.3147 versus LDA 0.1843; diversity 95.71% versus 77.14%. Nine AI-assisted search queries achieved mean Precision@5 86.67% and judged-pool Recall@5 48.81%. Twenty AI-assisted summary reviews averaged 4.55/5 factuality and 3.05/5 coverage. Language detection was 40/40 on AI paraphrases, not independent original articles.
+Both supplied Colab runs used commit `db639e9925585d7a4e707c2661e0d8ec3aec64fb`. Quickstart executed 13 code cells and Advanced Evaluation executed 9; both reported 23 passing tests. The organization-specific response returned only ORG entities and retained article 1347.
 
-The new dated CSV derives 20 English paraphrases from the supplied bilingual dataset, with unverified source dates and uneven monthly coverage. It supports only exploratory temporal analysis. No new temporal metrics are claimed until Colab executes. Conversation filtering has been patched; prior failing traces and test reports are archived under `evaluation/archive_pre_fix/`.
+| Metric | Recorded result |
+|---|---:|
+| Unique BBC articles | 1,440 |
+| Held-out classifier accuracy / macro F1 | 96.53% / 96.26% |
+| LDA / NMF mean NPMI | 0.1843 / 0.3147 |
+| LDA / NMF diversity | 77.14% / 95.71% |
+| Precision@5 / judged-pool Recall@5 | 86.67% / 48.81% |
+| Summary factuality / coverage | 4.55 / 3.05 out of 5 |
+| Language detection | 40/40 |
+| Temporal sample | 20 English records, 8 observed months |
 
-Commit the updated files, start a fresh Colab runtime, run Quickstart then Advanced Evaluation, and replace the saved notebooks and generated evidence. The setup now pulls updates with `--ff-only` and prints the commit. Do not report AI-assisted judgments as independent human review. Final reports, journal and presentation remain to be completed.
+## Evidence boundaries
+
+Retrieval scores cover nine queries with positive judgments; one AI/software query with no positive top-10 judgments was excluded. Recall is relative to the judged pool, not the full corpus. Retrieval and summary judgments were AI-assisted; independent human verification is not established. The 40 bilingual records are AI paraphrases from two editions of one publisher, not independent original-language coverage. Source dates and URLs have not been independently verified in this packaging pass. Translation execution does not establish translation accuracy or cultural bias.
+
+Temporal analysis uses the 20 English paraphrases, 12 of which fall in November 2026. Six observed months contain only one record each. Missing months are not zero-news months. Treat the charts as a pipeline demonstration, not representative news trends. The final classifier achieved 96.53% accuracy and 96.26% macro F1 on 288 held-out articles. A controlled midterm comparison requires matching splits.
+
+## Submission checklist
+
+- [x] Synchronize executed notebooks and latest evaluation artifacts.
+- [x] Record passing conversation regression and temporal execution evidence.
+- [ ] Verify article provenance and AI-assisted judgments; document actual reviewer participation.
+- [x] Generate final classifier evaluation.
+- [ ] Run extension evaluation and verify cultural-analysis limitations.
+- [ ] Complete technical report, executive summary, team reflective journal and presentation/demo.
+- [ ] Verify optional Flask deployment before claiming bonus credit.
+
+See `docs/LATEST_RUN_REVIEW.md` for merge provenance and next steps. No new model run was performed during packaging.
+
+## Final extensions
+After Colab setup, run `!python scripts/evaluate_extensions.py` and `!python -m pytest -q`. The extension adds opt-in term expansion, paired cross-language retrieval evaluation and category-filtered JSON brief export. Two new stub-based tests passed locally; full model execution is pending. Existing 23-test evidence is preserved.

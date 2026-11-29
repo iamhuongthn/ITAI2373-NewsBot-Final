@@ -64,42 +64,13 @@
       "intent": "entities",
       "entities": [
         {
-          "text": "minutes",
-          "label": "TIME",
-          "start": 698,
-          "end": 705
-        },
-        {
-          "text": "more than 80%",
-          "label": "PERCENT",
-          "start": 985,
-          "end": 998
-        },
-        {
           "text": "3ami",
           "label": "ORG",
           "start": 1471,
           "end": 1475
-        },
-        {
-          "text": "third",
-          "label": "ORDINAL",
-          "start": 1650,
-          "end": 1655
-        },
-        {
-          "text": "tim ellsmore",
-          "label": "PERSON",
-          "start": 2306,
-          "end": 2318
-        },
-        {
-          "text": "3ami",
-          "label": "CARDINAL",
-          "start": 2340,
-          "end": 2344
         }
-      ]
+      ],
+      "selected_article_id": 1347
     },
     "selected_article_id": 1347
   }

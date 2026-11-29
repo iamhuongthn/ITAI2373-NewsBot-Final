@@ -1,13 +1,16 @@
-# NewsBot 2.0 Technical Documentation (living draft)
+# NewsBot 2.0 Technical Documentation
 
-## Source and architecture
-This implementation extends the documented BBC News midterm project. It uses a TF-IDF + Multinomial Naive Bayes baseline; LDA/NMF topic models; VADER sentiment; spaCy NER; lazy transformer summarization; multilingual sentence embeddings; optional English/Vietnamese translation; deterministic conversation state; Flask API.
+## Architecture and data
+BBC CSV → validation and deduplication → TF-IDF classifier, LDA/NMF topic models and multilingual embedding index → analysis engine → notebook or Flask interface. The conversation layer maintains a selected article and routes follow-up requests to sentiment, NER, summary or translation. Models load lazily. The BBC corpus has 1,440 unique articles; no original publication dates. Supplementary data consists of 40 AI-paraphrased bilingual records and 20 English dated records drawn from them.
 
-## Data integrity
-The original Kaggle BBC training CSV contains 1,490 rows, with 1,440 unique articles after exact-text deduplication as reported in the midterm. The BBC data does not contain genuine publication timestamps. Topic/sentiment evolution must be disabled until a separately sourced dated corpus is added.
+## Installation and configuration
+From repository root, install requirements, download spaCy `en_core_web_sm`, run `python scripts/setup_data.py`, `python scripts/train.py`, `python scripts/evaluate.py`, and `python -m pytest -q`. Colab setup is provided in Quickstart. `config/settings.py` defines dataset and model paths. TopicModeler accepts topic count and method; the recorded run used seven topics and seed 42. Search uses multilingual MiniLM embeddings; summaries use DistilBART; translation uses Helsinki-NLP en/vi models. Model downloads require network access.
 
-## Reproduction
-See README for local/Colab setup. `scripts/train.py` saves a baseline classifier; `scripts/evaluate.py` generates held-out classification metrics; `pytest -q` checks critical functions. Transformer models are downloaded on first use and can be slow.
+## Recorded results
+Held-out accuracy 96.53%, macro F1 96.26% (288 test articles). Tech F1 93.48%, the lowest category. NMF NPMI 0.3147 versus LDA 0.1843; diversity 95.71% versus 77.14%. Search precision@5 86.67%, judged-pool recall@5 48.81% on nine queries. Summary factuality 4.55/5, coverage 3.05/5 (20 AI-assisted judgments). Language detection 40/40 on paraphrases. Temporal analysis covers eight observed months, with 12 of 20 records in November 2026. Conversation ORG filtering passed; 23 tests passed in supplied Colab evidence.
 
-## Limits and open requirements
-This is a runnable development project, not a production deployment. Topic coherence, search relevance, translation quality, summaries, cultural comparisons and full multi-turn accuracy require independent evaluations. Security hardening, deployed frontend, final report figures and team contributions remain to be completed.
+## Interfaces and extensions
+See `docs/api_reference.md`. `src/advanced_workflows.py` adds explicit query expansion, category-filtered briefing and JSON export. `scripts/evaluate_extensions.py` compares baseline and expanded retrieval using the same judged pool, evaluates paired-event cross-language retrieval in both directions, and exports a personalized brief. Two new stub tests passed locally; full model results are pending. No claim of improvement is made before execution.
+
+## Failure analysis and limitations
+Rugby precision@5 was 0.20; one AI/software query had no positive top-ten judgments and was excluded. Summary coverage is weaker than factuality. Source URLs and dates require independent verification. Bilingual text is AI paraphrase from two editions of one publisher, not independent cultural evidence. Translation execution is not translation accuracy. Temporal counts are not representative trends. Classifier comparison to midterm is not controlled unless splits match. Flask is local only; production deployment is unverified.

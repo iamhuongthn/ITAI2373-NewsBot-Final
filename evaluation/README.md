@@ -1,5 +1,5 @@
-# Final evaluation
+# Evaluation evidence
 
-Run `python scripts/evaluate.py` after downloading the dataset. The generated JSON contains actual held-out classification metrics from the final starter configuration; it is **not** the same model as the original midterm notebook. Do not reuse the midterm's 94.44% accuracy as the final model's measured accuracy without reproducing it.
+The current files are merged from the supplied Quickstart and Advanced Results archives. Quickstart-specific outputs, including `pytest_results.txt`, come from Quickstart; advanced metrics, temporal charts and `advanced_pytest_results.txt` come from Advanced Evaluation. Both test reports record 23 passing tests. Historical files under `archive_pre_fix/` are not current evidence.
 
-For the final submission, add topic quality analysis, labeled semantic-search relevance judgments, original-language translation review, multi-turn conversation success tests, performance measurements and error cases. Do not create empty result CSVs or claim unmeasured scores.
+See the root README for metric definitions and limitations. Run `python scripts/evaluate.py` to obtain final held-out classifier metrics, which are not included in the supplied execution evidence.
