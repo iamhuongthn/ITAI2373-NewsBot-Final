@@ -48,3 +48,11 @@ Open http://127.0.0.1:5000. Run commands from the repository root. On some envir
 
 `python scripts/evaluate.py` writes actual held-out classification metrics to `evaluation/final_classifier_evaluation.json`. Topic quality, semantic search relevance, summary factuality, translation quality, conversation accuracy and production deployment need additional evaluation. Model probabilities are not calibrated confidence guarantees. Co-occurring entities are not verified relationships. This project is an academic demonstration, not a production-hardened service.
 
+
+## Recorded evaluation and next run
+
+The supplied pre-fix run measured NMF NPMI 0.3147 versus LDA 0.1843; diversity 95.71% versus 77.14%. Nine AI-assisted search queries achieved mean Precision@5 86.67% and judged-pool Recall@5 48.81%. Twenty AI-assisted summary reviews averaged 4.55/5 factuality and 3.05/5 coverage. Language detection was 40/40 on AI paraphrases, not independent original articles.
+
+The new dated CSV derives 20 English paraphrases from the supplied bilingual dataset, with unverified source dates and uneven monthly coverage. It supports only exploratory temporal analysis. No new temporal metrics are claimed until Colab executes. Conversation filtering has been patched; prior failing traces and test reports are archived under `evaluation/archive_pre_fix/`.
+
+Commit the updated files, start a fresh Colab runtime, run Quickstart then Advanced Evaluation, and replace the saved notebooks and generated evidence. The setup now pulls updates with `--ff-only` and prints the commit. Do not report AI-assisted judgments as independent human review. Final reports, journal and presentation remain to be completed.

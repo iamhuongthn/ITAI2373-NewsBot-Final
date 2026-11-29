@@ -1,0 +1,5 @@
+..................                                                       [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_multilingual.py:2: could not import 'langdetect': No module named 'langdetect'
+SKIPPED [1] tests/test_web.py:2: could not import 'flask': No module named 'flask'
+18 passed, 2 skipped in 0.86s
