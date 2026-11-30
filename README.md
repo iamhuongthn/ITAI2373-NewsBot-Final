@@ -84,17 +84,14 @@ I completed the final project independently with disclosed AI assistance. See [I
 - [x] Complete individual contribution documentation.
 - [x] Add FAQ, troubleshooting and deployment instructions.
 - [x] Include offline demonstration evidence.
-- [ ] Confirm individual submission naming and presentation requirements.
-- [ ] Verify GitHub accessibility and portfolio structure.
-- [ ] Verify the reflective journal contains exactly three pages.
-- [ ] Record a working system demonstration.
-- [ ] Execute the focused tutorial notebooks.
+- [x] Verify public GitHub accessibility.
+- [x] Execute all seven focused tutorial notebooks.
+- [x] Execute the standalone extension evaluation notebook.
+- [x] Preserve final notebook outputs and evaluation artifacts.
 - [ ] Independently verify article provenance and AI assisted evaluation judgments.
 - [ ] Deploy the optional Flask application.
 
 See [Final Handoff](docs/FINAL_HANDOFF.md) for submission instructions.
-
-See [final handoff](docs/FINAL_HANDOFF.md) for exact steps. No new model run was performed during packaging.
 
 ## Final extensions
 
