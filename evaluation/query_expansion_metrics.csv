@@ -1,0 +1,19 @@
+query,method,submitted_query,precision_at_5,judged_pool_recall_at_5
+mobile phones and internet technology,baseline,mobile phones and internet technology,0.8,0.5714285714285714
+mobile phones and internet technology,expanded,mobile phones and internet technology cellular handset smartphone,0.6,0.42857142857142855
+football teams and championships,baseline,football teams and championships,0.8,0.5714285714285714
+football teams and championships,expanded,football teams and championships soccer league cup,0.4,0.2857142857142857
+economic growth and interest rates,baseline,economic growth and interest rates,1.0,0.5
+economic growth and interest rates,expanded,economic growth and interest rates,1.0,0.5
+government elections and political parties,baseline,government elections and political parties,1.0,0.5
+government elections and political parties,expanded,government elections and political parties,1.0,0.5
+movies and film awards,baseline,movies and film awards,1.0,0.5
+movies and film awards,expanded,movies and film awards,1.0,0.5
+cybersecurity and online privacy,baseline,cybersecurity and online privacy,1.0,0.5
+cybersecurity and online privacy,expanded,cybersecurity and online privacy computer security hacking privacy,0.8,0.4
+stock market and company profits,baseline,stock market and company profits,1.0,0.5
+stock market and company profits,expanded,stock market and company profits,1.0,0.5
+rugby tournament results,baseline,rugby tournament results,0.2,0.25
+rugby tournament results,expanded,rugby tournament results six nations union match,0.4,0.5
+music artists and album releases,baseline,music artists and album releases,1.0,0.5
+music artists and album releases,expanded,music artists and album releases,1.0,0.5

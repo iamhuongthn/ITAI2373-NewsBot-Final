@@ -1,0 +1,38 @@
+{
+  "query": "rugby tournament",
+  "expanded_query": "rugby tournament six nations union match",
+  "category": "sport",
+  "articles": [
+    {
+      "index": 402,
+      "score": 0.5498648881912231,
+      "text": "bortolami predicts dour contest italy skipper marco bortolami believes saturday s six nations contest against scotland will be a scrappy encounter. with both sides looking for their first win of the championship the third-round game at murrayfield has been billed as a wooden-spoon decider. and bortolami feels the edinburgh contest could end up being a bruising battle of the packs. it will not be a pretty game because both teams are desperate to gain their first win said the lock forward. italy h",
+      "article_id": "bbc_402"
+    },
+    {
+      "index": 290,
+      "score": 0.5440710186958313,
+      "text": "celts savour grand slam prospect the six nations has heralded a new order in northern hemisphere rugby this year and wales and ireland rather than traditional big guns france and england face a potential grand slam play-off in three weeks time. but before that game in cardiff wales must get past scotland at murrayfield while ireland face the not insignificant task of a home fixture with the mercurial french. no-one knows what mood france will be in at lansdowne road on 12 march - sublime as in t",
+      "article_id": "bbc_290"
+    },
+    {
+      "index": 403,
+      "score": 0.540520191192627,
+      "text": "england given tough sevens draw england will have to negotiate their way through a tough draw if they are to win the rugby world cup sevens in hong kong next month. the second seeds have been drawn against samoa france italy georgia and chinese taipei. the top two sides in each pool qualify but england could face 2001 winners new zealand in the quarter-finals if they stumble against samoa. scotland and ireland are in pool a together with the all blacks. england won the first event of the interna",
+      "article_id": "bbc_403"
+    },
+    {
+      "index": 764,
+      "score": 0.5393829345703125,
+      "text": "a november to remember last saturday one newspaper proclaimed that england were still the number one side in the world. that statement was made to look a little foolish by events later that afternoon at twickenham. but it illustrated the wonderful unpredictability of test rugby at the highest level at the end of a richly entertaining autumn series. the final weekend threw the world pecking order into renewed confusion with australia s triumph in london followed by france s capitulation to new ze",
+      "article_id": "bbc_764"
+    },
+    {
+      "index": 864,
+      "score": 0.5239244103431702,
+      "text": "lions blow to world cup winners british and irish lions coach clive woodward says he is unlikely to select any players not involved in next year s rbs six nations championship. world cup winners lawrence dallaglio neil back and martin johnson had all been thought to be in the frame for next summer s tour to new zealand. i don t think you can ever say never said woodward. but i would have to have a compulsive reason to pick any player who is not available to international rugby. dallaglio back an",
+      "article_id": "bbc_864"
+    }
+  ],
+  "note": "Retrieved excerpts, not independently verified facts."
+}
