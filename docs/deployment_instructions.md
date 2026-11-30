@@ -1,0 +1,3 @@
+# Optional deployment
+
+The Flask app is not deployed by this package. For a hosted demo, use a Python 3.11 service with sufficient RAM and model cache storage. Install `requirements.txt` and `gunicorn`, then run `python -m spacy download en_core_web_sm`, `python scripts/setup_data.py`, and `python scripts/train.py`. Set a strong `SECRET_KEY` in the hosting environment. Start with `gunicorn --workers 1 --threads 1 --timeout 180 --bind 0.0.0.0:$PORT app:app`. Restrict access until security and resource controls are verified. Check `/api/health` and run an actual analyze and query request. Record the accessible URL only after verification. See [deployment guide](deployment_guide.md). No bonus credit is claimed.

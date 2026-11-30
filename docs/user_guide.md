@@ -8,3 +8,5 @@
 6. The first semantic search or summarization request may download a pretrained model and take time.
 
 The BBC corpus is historical English news. Queries such as 'this week' cannot return verified recent news without a separately sourced current dated dataset. Model output is not fact-checked news.
+
+See [FAQ and troubleshooting](FAQ.md) and [demo instructions](../demo/demo_video_link.md).

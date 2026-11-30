@@ -1,3 +1,17 @@
-# Submission deliverables
+# Submission Deliverables
 
-Four draft deliverables restored from the previous package. Technical and executive PDFs and slides include the latest extension results. Confirm actual group and submitter names, replace placeholders in filenames, complete the three-page reflective journal with actual team input, and review before submission.
+The following documents support the individual final project for ITAI 2373, NewsBot Intelligence System 2.0.
+
+| Deliverable | File |
+|---|---|
+| Technical Documentation | [Technical Documentation PDF](FP_TechnicalDoc_HuongNguyen_Individual_ITAI2373.pdf) |
+| Executive Summary | [Executive Summary PDF](FP_ExecutiveSummary_HuongNguyen_Individual_ITAI2373.pdf) |
+| Individual Reflective Journal | [Reflective Journal PDF](FP_ReflectiveJournal_HuongNguyen_Individual_ITAI2373.pdf) |
+| Final Presentation | [PowerPoint Presentation](FP_Presentation_HuongNguyen_Individual_ITAI2373.pptx) |
+
+The final project was completed independently with disclosed AI assistance.
+
+The presentation contains seven main slides designed for the five minute classroom presentation.
+
+The Individual group identifier and final presentation slide count remain subject to instructor confirmation.
+

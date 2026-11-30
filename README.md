@@ -36,7 +36,7 @@ Open http://127.0.0.1:5000. Run commands from the repository root. On some envir
 - `src/multilingual`: language detection, optional en <-> vi translation, cross-language retrieval
 - `src/conversation`: deterministic intent classification, contextual follow-ups
 - `src/utils`: evaluation, visualizations, JSON export
-- `notebooks`: eight executable Colab notebooks (quickstart + seven focused modules)
+- `notebooks`: main evaluation notebooks, seven focused tutorials and extension evaluation
 - `scripts`: data setup, training, evaluation, optional original midterm notebook download
 - `app.py`, `templates`, `static`: local Flask dashboard and API
 - `tests`: unit and integration tests that avoid downloading heavy transformer models
@@ -72,18 +72,29 @@ Retrieval scores cover nine queries with positive judgments; one AI/software que
 
 Temporal analysis uses the 20 English paraphrases, 12 of which fall in November 2026. Six observed months contain only one record each. Missing months are not zero-news months. Treat the charts as a pipeline demonstration, not representative news trends. The final classifier achieved 96.53% accuracy and 96.26% macro F1 on 288 held-out articles. A controlled midterm comparison requires matching splits.
 
-## Submission checklist
+## Individual Contribution and Submission Checklist
 
-- [x] Synchronize executed notebooks and latest evaluation artifacts.
-- [x] Record passing conversation regression and temporal execution evidence.
-- [ ] Verify article provenance and AI-assisted judgments; document actual reviewer participation.
-- [x] Generate final classifier evaluation.
-- [x] Run extension evaluation.
-- [ ] Verify cultural-analysis limitations and provenance.
-- [ ] Complete technical report, executive summary, team reflective journal and presentation/demo.
-- [ ] Verify optional Flask deployment before claiming bonus credit.
+I completed the final project independently with disclosed AI assistance. See [Individual Contributions](docs/individual_contributions.md).
 
-See `docs/LATEST_RUN_REVIEW.md` for merge provenance and next steps. No new model run was performed during packaging.
+- [x] Complete all four core NLP modules.
+- [x] Execute the main notebooks and preserve evaluation artifacts.
+- [x] Record 25 passing automated tests.
+- [x] Complete classification and advanced NLP evaluations.
+- [x] Include all four academic deliverables.
+- [x] Complete individual contribution documentation.
+- [x] Add FAQ, troubleshooting and deployment instructions.
+- [x] Include offline demonstration evidence.
+- [ ] Confirm individual submission naming and presentation requirements.
+- [ ] Verify GitHub accessibility and portfolio structure.
+- [ ] Verify the reflective journal contains exactly three pages.
+- [ ] Record a working system demonstration.
+- [ ] Execute the focused tutorial notebooks.
+- [ ] Independently verify article provenance and AI assisted evaluation judgments.
+- [ ] Deploy the optional Flask application.
+
+See [Final Handoff](docs/FINAL_HANDOFF.md) for submission instructions.
+
+See [final handoff](docs/FINAL_HANDOFF.md) for exact steps. No new model run was performed during packaging.
 
 ## Final extensions
 
