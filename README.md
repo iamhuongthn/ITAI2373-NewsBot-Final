@@ -98,3 +98,7 @@ See [Final Handoff](docs/FINAL_HANDOFF.md) for submission instructions.
 The supplied extension run reports 25 passing tests (2.01 s). On nine judged queries, baseline Precision@5 was 86.67% and expanded Precision@5 was 80.00%; judged-pool Recall@5 was 48.81% and 45.71%, respectively. Rugby improved from 20% to 40% precision, while mobile, football and cybersecurity declined. Five queries were unchanged. Keep baseline retrieval as default. Expanded results may include unjudged documents. Across 40 bidirectional paired-event queries, Hit@1 was 95%, Hit@5 100%, and MRR 0.9625 in both directions. These are results on a small AI-paraphrased corpus, not independent cultural or translation-quality validation. The sport-filtered rugby JSON brief demonstrates excerpt retrieval and export, not synthesized factual reporting.
 
 Run `python -m scripts.evaluate_extensions` after dataset setup. See `evaluation/extension_pytest_results.txt` for the latest test report.
+
+## Interactive Colab demonstration
+
+Open [NewsBot2_Interactive_Demo.ipynb](https://colab.research.google.com/github/iamhuongthn/ITAI2373-NewsBot-Final/blob/master/notebooks/NewsBot2_Interactive_Demo.ipynb) after pushing the updated project. Run setup and launch before class. The temporary Colab proxy opens the real Flask UI; it is not a permanent public deployment. See [demo instructions](docs/colab_demo.md). This new launcher has not yet been executed in Colab; existing evaluation artifacts are unchanged.

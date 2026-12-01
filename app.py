@@ -1,4 +1,5 @@
 import os
+import secrets
 from pathlib import Path
 from flask import Flask,render_template,request,jsonify,session
 from config.settings import DATASET,MODEL
@@ -6,7 +7,7 @@ from src.engine import NewsBotEngine
 from src.conversation.interface import ConversationalInterface
 
 app=Flask(__name__)
-app.secret_key=os.environ.get('SECRET_KEY','local-demo-only-change-before-deployment')
+app.secret_key=os.environ.get('SECRET_KEY',secrets.token_hex(32))
 engine=None
 
 def get_engine():
